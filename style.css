@@ -1,0 +1,10 @@
+:root { --teal: #064e4a; --mint: #e6f6f2; --coral: #ff6b57; --ink: #0c2624; --white: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--mint); color: var(--ink); font-family: Verdana, Geneva, sans-serif; line-height: 1.5; }
+header { background: var(--teal); color: var(--white); text-align: center; padding: 2.5rem 1rem; border-bottom: .5rem solid var(--coral); }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.1; }
+main { max-width: 48rem; margin: auto; padding: 1rem; }
+#answers { list-style: none; padding: 0; }
+#answers li { background: var(--white); border-left: .5rem solid var(--coral); border-radius: .25rem; padding: 1rem; margin-bottom: 1rem; }
+h2 { margin: 0 0 .5rem; font-size: 1rem; color: var(--teal); }
+pre { margin: 0; max-height: 16rem; overflow: auto; white-space: pre-wrap; font-size: .85rem; }
